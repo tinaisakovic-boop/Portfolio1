@@ -1,0 +1,117 @@
+/*
+  Réglages visuels généraux :
+  Polices : --police-texte, --police-titres
+  Couleurs : --couleur-fond, --couleur-surface, --couleur-texte, --couleur-secondaire, --couleur-lien, --couleur-contour
+  Fonds : --couleur-fond, --couleur-surface
+  Arrondi des coins : --arrondi
+  Épaisseur des contours : --contour
+  Espacement : --espace-section, --espace-bloc, --espace-petit, --sans-espace
+  Images : --largeur-image, --hauteur-image, --hauteur-hero
+  Texte : --interligne
+*/
+:root {
+  --police-texte: "Georgia", "Times New Roman", serif;
+  --police-titres: Arial, Helvetica, sans-serif;
+  --couleur-fond: #f6f2ec;
+  --couleur-surface: #fffdf9;
+  --couleur-texte: #211d1b;
+  --couleur-secondaire: #6b625a;
+  --couleur-lien: #7a5a3f;
+  --couleur-contour: #ded4c8;
+  --arrondi: 0.25rem;
+  --contour: 1px;
+  --espace-section: 4rem;
+  --espace-bloc: 1.5rem;
+  --espace-petit: 0.75rem;
+  --sans-espace: 0;
+  --largeur-image: 100%;
+  --hauteur-image: 18rem;
+  --hauteur-hero: 28rem;
+  --interligne: 1.7;
+}
+
+/* Corps de page */
+body {
+  background-color: var(--couleur-fond);
+  color: var(--couleur-texte);
+  font-family: var(--police-texte);
+  line-height: var(--interligne);
+}
+
+/* Titres */
+h1,
+h2,
+h3,
+h4 {
+  color: var(--couleur-texte);
+  font-family: var(--police-titres);
+}
+
+/* Liens */
+a {
+  color: var(--couleur-lien);
+}
+
+/* Textes secondaires */
+.text-muted {
+  color: var(--couleur-secondaire) !important;
+}
+
+/* Sections */
+.section-page {
+  padding-bottom: var(--espace-section);
+  padding-top: var(--espace-section);
+}
+
+/* Cartes et encadrés */
+.card,
+.bloc-info,
+.image-cadre {
+  background-color: var(--couleur-surface);
+  border: var(--contour) solid var(--couleur-contour);
+  border-radius: var(--arrondi);
+}
+
+/* Cartes de projet */
+.card {
+  color: var(--couleur-texte);
+  text-decoration: none;
+}
+
+/* Images */
+img {
+  display: block;
+  width: var(--largeur-image);
+}
+
+/* Images principales */
+.image-hero {
+  height: var(--hauteur-hero);
+  object-fit: cover;
+}
+
+/* Images de galerie */
+.image-galerie {
+  height: var(--hauteur-image);
+  object-fit: cover;
+}
+
+/* Encadrés d'information */
+.bloc-info {
+  padding: var(--espace-bloc);
+}
+
+/* Paragraphes de projet */
+.texte-projet p {
+  margin-bottom: var(--espace-bloc);
+}
+
+/* Titres de section */
+.titre-section {
+  margin-bottom: var(--espace-bloc);
+}
+
+/* Listes simples */
+.liste-simple {
+  margin-bottom: var(--sans-espace);
+}

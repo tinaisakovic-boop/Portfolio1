@@ -1,0 +1,62 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2758
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\froman\fcharset0 Times-Roman;\f1\froman\fcharset0 Times-Bold;\f2\froman\fcharset0 Times-Italic;
+\f3\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;\red0\green0\blue0;\red33\green29\blue30;\red80\green80\blue80;
+\red33\green29\blue30;}
+{\*\expandedcolortbl;;\cssrgb\c0\c0\c0;\csgenericrgb\c12941\c11373\c11765;\csgenericrgb\c31373\c31373\c31373;
+\csgenericrgb\c12941\c11373\c11765;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww16580\viewh12200\viewkind0
+\deftab720
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs24 \cf0 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Titre : The Sorority\
+Discipline : Architecture int\'e9rieure \
+Ann\'e9e : 2026 \
+Lieu : Nice \
+Surface : 300 m\'b2 \
+Description : 
+\f1\b \strokec2 The Sorority
+\f0\b0 \strokec2  est un projet imagin\'e9 autour d\'92une probl\'e9matique actuelle : la s\'e9curit\'e9 des femmes dans l\'92espace public. L\'92objectif est de cr\'e9er un lieu hybride, \'e0 la fois espace de vie en journ\'e9e et refuge s\'e9curis\'e9 la nuit.\
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec2 Implant\'e9 \'e0 l\'92ESC Bonaparte \'e0 Nice, le projet propose un environnement accessible, chaleureux et rassurant. L\'92am\'e9nagement s\'92appuie sur des formes courbes inspir\'e9es du corps f\'e9minin, des couleurs pastel et des mat\'e9riaux naturels afin de cr\'e9er une atmosph\'e8re douce et apaisante.\
+En journ\'e9e, le lieu accueille des espaces de coworking, d\'92\'e9changes et de bien-\'eatre favorisant la rencontre et la confiance. La nuit, il devient un espace d\'92accueil et d\'92accompagnement pour les femmes en situation de danger.\
+Pens\'e9 comme une extension physique de l\'92application Sororit\'e9, The Sorority place l\'92architecture au service de la protection, de la solidarit\'e9 et du bien-\'eatre.
+\fs22 \
+\pard\pardeftab720\sl241\qj\partightenfactor0
+\cf3 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 Dans le cadre de ce concours, un projet imagin\'e9 en r\'e9ponse \'e0 une probl\'e9matique soci\'e9tale actuelle : la s\'e9curit\'e9 des femmes dans l\'92espace public. \
+L\'92objectif est de concevoir un lieu hybride, capable d\'92accompagner les femmes aussi bien dans leur quotidien que dans des situations d\'92urgence, en proposant un environnement s\'e9curisant, accueillant et bienveillant. \
+Ce site a \'e9t\'e9 choisi pour son accessibilit\'e9 et son \'e9volution urbaine. Anciennement situ\'e9 dans une rue consid\'e9r\'e9e comme peu s\'e9curis\'e9e, le quartier a b\'e9n\'e9fici\'e9 d\'92importants am\'e9nagements qui en font aujourd\'92hui un espace plus s\'fbr. \
+\pard\pardeftab720\sl201\qj\partightenfactor0
+\cf3 Desservi par les transports en commun et facilement accessible, il constitue un emplacement id\'e9al pour accueillir un lieu ouvert \'e0 toutes. \
+\
+\pard\pardeftab720\sl241\qc\partightenfactor0
+\cf4 \
+\pard\pardeftab720\sl241\qj\partightenfactor0
+\cf3 \
+Les formes courbes, inspir\'e9es des lignes du corps f\'e9minin, renforcent cette sensation de douceur et de protection, tandis que les jeux de mati\'e8res participent \'e0 une exp\'e9rience sensorielle rassurante. \
+L\'92identit\'e9 du projet repose sur une ambiance douce et apaisante. Le moodboard d\'e9veloppe une palette de couleurs pastel m\'ealant bleu clair, rose poudr\'e9, beige, bordeaux et nuances naturelles \cf5 .\cf3 \
+\pard\pardeftab720\sl201\qj\partightenfactor0
+\cf3 Les mat\'e9riaux s\'e9lectionn\'e9s parquet en ch\'eane, moquette rose p\'e2le, voilage \'e9cru, terrazzo, textiles \'e9crus et fibres naturelles \cf5 cr\'e9ent une atmosph\'e8re chaleureuse et r\'e9confortante. \cf3 \
+\
+\pard\pardeftab720\sl241\qj\partightenfactor0
+\cf3 Les modules de mobilier ont \'e9t\'e9 con\'e7us autour d\'92un principe de flexibilit\'e9. Les assises, tables et \'e9l\'e9ments modulables permettent d\'92adapter les espaces selon les diff\'e9rents usages, tout en conservant une coh\'e9rence esth\'e9tique et fonctionnelle. \
+\pard\pardeftab720\sl201\qj\partightenfactor0
+\cf3 The Sorority s\'92inscrit \'e9galement dans la continuit\'e9 de l\'92application \'abthe Sorority\'bb, en devenant son extension physique
+\f2\i . 
+\f0\i0 Gr\'e2ce \'e0 ce lien, les utilisatrices de l\'92application peuvent \'eatre orient\'e9es rapidement vers ce lieu refuge lorsqu\'92elles en ressentent le besoin, renfor\'e7ant ainsi le r\'e9seau d\'92entraide existant. \
+\pard\pardeftab720\sl241\qj\partightenfactor0
+\cf4 \
+\
+\pard\pardeftab720\sl241\qj\partightenfactor0
+\cf3 Le lieu \'e9volue selon les moments de la journ\'e9e. En journ\'e9e, il fonctionne comme un v\'e9ritable espace de vie d\'e9di\'e9 aux femmes, favorisant les rencontres, le partage et la confiance. Il accueille un espace de coworking, des salles d\'92activit\'e9s, une salle de conf\'e9rence ainsi qu\'92un espace de yoga, offrant un environnement propice au bien-\'eatre et \'e0 l\'92entraide. \
+\
+\pard\pardeftab720\sl201\qj\partightenfactor0
+\cf3 La nuit, le projet se transforme en refuge s\'e9curis\'e9 destin\'e9 aux femmes en situation de danger. Elles y trouvent un accueil bienveillant assur\'e9 par du personnel form\'e9, capable d\'92apporter un accompagnement physique, psychologique ou d\'92orienter les personnes vers les structures adapt\'e9es selon leurs besoins \
+\
+\pard\pardeftab720\sl241\qj\partightenfactor0
+\cf3 L\'92organisation des espaces suit une progression r\'e9fl\'e9chie : les zones les plus publiques sont situ\'e9es \'e0 proximit\'e9 de l\'92entr\'e9e, tandis que les espaces les plus intimes prennent place au fond du b\'e2timent afin de pr\'e9server la confidentialit\'e9 et le sentiment de s\'e9curit\'e9. \
+\pard\pardeftab720\sl201\qj\partightenfactor0
+\cf3 \'c0 travers son architecture int\'e9rieure et son identit\'e9 sensible, The Sorority propose un environnement o\'f9 protection, bien-\'eatre et solidarit\'e9 deviennent les fondements du projet.
+\f3\fs20 \cf4 \
+}
